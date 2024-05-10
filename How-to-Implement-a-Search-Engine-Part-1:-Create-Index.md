@@ -91,7 +91,8 @@ Every line of the file contains a separate term. The line starts with a term, an
 web|1:0,2;2:2
 
 Here is another example of index creation. All the parsing operations are performed (including stemming) on the words to obtain the terms.
-![create_index_1](https://github.com/lakshyajit165/infohive_search_engine/assets/30868587/5b9f53e1-d697-4b65-a406-b1225def2376)
+<img width="678" alt="image" src="https://github.com/lakshyajit165/infohive_search_engine/assets/30868587/7d4cff4d-27c5-4bca-9db4-49dbff35a403">
+
 
 **Experiments**
 
